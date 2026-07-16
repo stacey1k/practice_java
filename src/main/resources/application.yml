@@ -3,9 +3,9 @@ spring:
     name: board
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/board_db
-    username: user
-    password: password
+    url: jdbc:postgresql://${DATABASE_HOST}:${DATABASE_PORT}/${DATABASE_NAME}
+    username: ${DATABASE_USER}
+    password: ${DATABASE_PASSWORD}
     driver-class-name: org.postgresql.Driver
 
   jpa:
